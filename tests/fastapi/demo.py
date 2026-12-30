@@ -6,6 +6,7 @@ from fastapi import FastAPI
 from fastapi.responses import HTMLResponse, PlainTextResponse
 from pydantic import BaseModel, Field
 from pydantic_resolve import (
+    AutoLoad,
     Collector,
     DefineSubset,
     ExposeAs,
@@ -26,9 +27,6 @@ from tests.service.schema.schema import (
     diagram,
     init_db,
 )
-
-# 创建 AutoLoad 工厂（v4: 从 diagram 实例创建）
-AutoLoad = diagram.create_auto_load()
 
 # 配置全局 resolver
 config_global_resolver(diagram)

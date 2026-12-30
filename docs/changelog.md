@@ -279,6 +279,11 @@
 - 0.27.0
   - [x] fix: include `web/dist/` in wheel via hatch artifacts config (was missing from PyPI wheel)
 
+## 0.28.0
+- [x] upgrade `pydantic-resolve` to 6.5.1
+- [x] migrate test demos to pydantic-resolve v6 `AutoLoad` API (removed `ErDiagram.create_auto_load()`)
+- [x] support latest FastAPI (0.170.4 / Starlette 1.11.2)
+
 ## unrelease
 - x.x.x
     - [ ] 2.show relationship list when double click entity in er diagram

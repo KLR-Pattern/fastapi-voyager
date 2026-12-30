@@ -13,6 +13,7 @@ from django.http import HttpResponse
 from ninja import NinjaAPI
 from pydantic import BaseModel, Field
 from pydantic_resolve import (
+    AutoLoad,
     Collector,
     DefineSubset,
     ExposeAs,
@@ -25,9 +26,6 @@ from pydantic_resolve import (
 
 from tests.service.schema.extra import A
 from tests.service.schema.schema import Brand, Product, ProductVariant, User, diagram, init_db
-
-# 创建 AutoLoad 工厂（v4: 从 diagram 实例创建）
-AutoLoad = diagram.create_auto_load()
 
 # 配置全局 resolver
 config_global_resolver(diagram)
